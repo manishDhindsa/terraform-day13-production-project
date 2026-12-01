@@ -1,0 +1,5 @@
+environment = "dev"
+instance_type = "t2.micro"
+vpc_cidr = "10.10.0.0/16"
+subnet_public_01 = "10.10.1.0/24"
+subnet_private_01 = "10.10.2.0/24"
