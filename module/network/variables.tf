@@ -1,15 +1,15 @@
 variable "vpc_cidr" {
-	type = string
+  type = string
 }
 
 variable "environment" {
-	type = string
+  type = string
 }
 
 variable "subnet_public_01" {
-	type = string
+  type = string
 }
 
 variable "subnet_private_01" {
-	type = string
+  type = string
 }
